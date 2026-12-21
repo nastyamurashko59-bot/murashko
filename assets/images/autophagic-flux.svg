@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1320" role="img" aria-labelledby="title description">
+  <title id="title">Упрощённая схема макроаутофагического потока</title>
+  <desc id="description">Учебная схема показывает захват материала фагофором, образование двухмембранной аутофагосомы, её взаимодействие с лизосомой, расщепление содержимого и рециклинг продуктов.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto">
+      <path d="M1 1L10 6L1 11" fill="none" stroke="#527287" stroke-width="2"/>
+    </marker>
+    <linearGradient id="membrane" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#dff4ef"/>
+      <stop offset="1" stop-color="#c5e7e0"/>
+    </linearGradient>
+    <linearGradient id="lysosome" x1="0" x2="1">
+      <stop offset="0" stop-color="#eee7fa"/>
+      <stop offset="1" stop-color="#d8c9f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="1320" rx="26" fill="#f4f8fa"/>
+  <text x="500" y="58" text-anchor="middle" fill="#17364a" font-family="Arial, sans-serif" font-size="30" font-weight="700">Аутофагический поток</text>
+  <text x="500" y="92" text-anchor="middle" fill="#52677b" font-family="Arial, sans-serif" font-size="18">Упрощённая схема макроаутофагии</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="70" y="125" width="860" height="205" rx="18" fill="#fff" stroke="#cbd8e2" stroke-width="2"/>
+    <circle cx="120" cy="170" r="24" fill="#0e766e"/>
+    <text x="120" y="178" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">1</text>
+    <text x="165" y="178" fill="#17364a" font-size="23" font-weight="700">Захват клеточного материала</text>
+    <path d="M185 260 C185 207 270 207 270 260 M185 260 C185 313 270 313 270 260" fill="none" stroke="#287d74" stroke-width="9"/>
+    <path d="M202 251 C218 226 240 277 257 247" fill="none" stroke="#c47719" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="225" cy="246" r="5" fill="#c47719"/>
+    <text x="335" y="230" fill="#344b60" font-size="18">Фагофор — растущая мембрана —</text>
+    <text x="335" y="259" fill="#344b60" font-size="18">окружает часть цитоплазмы или</text>
+    <text x="335" y="288" fill="#344b60" font-size="18">выбранный клеточный груз.</text>
+
+    <path d="M500 337L500 367" fill="none" stroke="#527287" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <rect x="70" y="385" width="860" height="205" rx="18" fill="#fff" stroke="#cbd8e2" stroke-width="2"/>
+    <circle cx="120" cy="430" r="24" fill="#0e766e"/>
+    <text x="120" y="438" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">2</text>
+    <text x="165" y="438" fill="#17364a" font-size="23" font-weight="700">Замыкание аутофагосомы</text>
+    <ellipse cx="225" cy="505" rx="66" ry="48" fill="#eaf4f5" stroke="#1763a5" stroke-width="8"/>
+    <ellipse cx="225" cy="505" rx="54" ry="37" fill="none" stroke="#287d74" stroke-width="6"/>
+    <path d="M196 502 C211 482 224 523 244 497" fill="none" stroke="#c47719" stroke-width="7" stroke-linecap="round"/>
+    <text x="335" y="488" fill="#344b60" font-size="18">После замыкания груз оказывается</text>
+    <text x="335" y="517" fill="#344b60" font-size="18">внутри двухмембранной структуры.</text>
+    <text x="335" y="546" fill="#344b60" font-size="18">LC3 связан с аутофагическими мембранами.</text>
+
+    <path d="M500 597L500 627" fill="none" stroke="#527287" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <rect x="70" y="645" width="860" height="205" rx="18" fill="#fff" stroke="#cbd8e2" stroke-width="2"/>
+    <circle cx="120" cy="690" r="24" fill="#0e766e"/>
+    <text x="120" y="698" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">3</text>
+    <text x="165" y="698" fill="#17364a" font-size="23" font-weight="700">Доставка к лизосомальному компартменту</text>
+    <ellipse cx="205" cy="770" rx="48" ry="38" fill="#eaf4f5" stroke="#1763a5" stroke-width="7"/>
+    <ellipse cx="205" cy="770" rx="38" ry="29" fill="none" stroke="#287d74" stroke-width="5"/>
+    <circle cx="305" cy="770" r="39" fill="url(#lysosome)" stroke="#7657a6" stroke-width="5"/>
+    <circle cx="293" cy="760" r="5" fill="#7657a6"/>
+    <circle cx="314" cy="780" r="6" fill="#7657a6"/>
+    <path d="M258 770L268 770" fill="none" stroke="#527287" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="390" y="748" fill="#344b60" font-size="18">Аутофагосома взаимодействует</text>
+    <text x="390" y="777" fill="#344b60" font-size="18">с лизосомой; этапы созревания</text>
+    <text x="390" y="806" fill="#344b60" font-size="18">зависят от клеточного контекста.</text>
+
+    <path d="M500 857L500 887" fill="none" stroke="#527287" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <rect x="70" y="905" width="860" height="205" rx="18" fill="#fff" stroke="#cbd8e2" stroke-width="2"/>
+    <circle cx="120" cy="950" r="24" fill="#0e766e"/>
+    <text x="120" y="958" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">4</text>
+    <text x="165" y="958" fill="#17364a" font-size="23" font-weight="700">Расщепление и рециклинг</text>
+    <circle cx="225" cy="1020" r="52" fill="url(#lysosome)" stroke="#7657a6" stroke-width="7"/>
+    <path d="M199 1014l15-12 11 18 14-16 13 14" fill="none" stroke="#c47719" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="207" cy="1040" r="4" fill="#0e766e"/>
+    <circle cx="237" cy="1044" r="5" fill="#0e766e"/>
+    <text x="335" y="1002" fill="#344b60" font-size="18">Кислая среда и ферменты помогают</text>
+    <text x="335" y="1031" fill="#344b60" font-size="18">расщеплять доставленный материал;</text>
+    <text x="335" y="1060" fill="#344b60" font-size="18">продукты могут повторно использоваться.</text>
+
+    <rect x="70" y="1140" width="860" height="130" rx="14" fill="#fff5e8" stroke="#e7c89f" stroke-width="2"/>
+    <text x="98" y="1180" fill="#684b2d" font-size="18" font-weight="700">Важно для интерпретации</text>
+    <text x="98" y="1212" fill="#684b2d" font-size="17">Число LC3-положительных структур — не измерение потока само по себе.</text>
+    <text x="98" y="1242" fill="#684b2d" font-size="17">Схема концептуальная, не в масштабе; оценивайте динамику и контроли.</text>
+  </g>
+</svg>

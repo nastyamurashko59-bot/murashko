@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1180" role="img" aria-labelledby="title description">
+  <title id="title">Упрощённая схема PINK1/Parkin-зависимой митофагии</title>
+  <desc id="description">Последовательность от митохондриального стресса и накопления PINK1 до маркировки Parkin, захвата аутофагосомой и доставки материала в лизосомальный компартмент.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto">
+      <path d="M1,1 L10,6 L1,11" fill="none" stroke="#527287" stroke-width="2" />
+    </marker>
+    <linearGradient id="mitoFill" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#dff4ef" />
+      <stop offset="1" stop-color="#c4e6df" />
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="1180" rx="24" fill="#f4f8fa" />
+  <text x="500" y="58" text-anchor="middle" fill="#17364a" font-family="Arial, sans-serif" font-size="30" font-weight="700">Митофагия: упрощённая схема</text>
+  <text x="500" y="94" text-anchor="middle" fill="#52677b" font-family="Arial, sans-serif" font-size="18">Канонический PINK1/Parkin-зависимый путь</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="70" y="130" width="860" height="185" rx="18" fill="#ffffff" stroke="#cbd8e2" stroke-width="2" />
+    <circle cx="120" cy="176" r="24" fill="#0e766e" />
+    <text x="120" y="184" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700">1</text>
+    <text x="165" y="183" fill="#17364a" font-size="23" font-weight="700">Митохондриальный стресс</text>
+    <rect x="155" y="212" width="330" height="70" rx="35" fill="url(#mitoFill)" stroke="#287d74" stroke-width="5" />
+    <path d="M185 247 C215 216,245 277,275 244 S335 218,365 248 S425 274,455 240" fill="none" stroke="#368f84" stroke-width="5" />
+    <text x="535" y="235" fill="#344b60" font-size="18">При некоторых видах повреждения,</text>
+    <text x="535" y="263" fill="#344b60" font-size="18">например потере ΔΨm, меняется</text>
+    <text x="535" y="291" fill="#344b60" font-size="18">импорт и обработка PINK1.</text>
+
+    <path d="M500 320 L500 353" fill="none" stroke="#527287" stroke-width="3" marker-end="url(#arrow)" />
+
+    <rect x="70" y="370" width="860" height="165" rx="18" fill="#ffffff" stroke="#cbd8e2" stroke-width="2" />
+    <circle cx="120" cy="416" r="24" fill="#0e766e" />
+    <text x="120" y="424" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700">2</text>
+    <text x="165" y="423" fill="#17364a" font-size="23" font-weight="700">PINK1 стабилизируется</text>
+    <rect x="170" y="449" width="270" height="54" rx="27" fill="url(#mitoFill)" stroke="#287d74" stroke-width="4" />
+    <circle cx="208" cy="445" r="12" fill="#1763a5" />
+    <circle cx="257" cy="443" r="12" fill="#1763a5" />
+    <circle cx="306" cy="444" r="12" fill="#1763a5" />
+    <text x="490" y="466" fill="#344b60" font-size="18">PINK1 накапливается на наружной</text>
+    <text x="490" y="494" fill="#344b60" font-size="18">мембране и участвует в активации</text>
+    <text x="490" y="522" fill="#344b60" font-size="18">сигнала для Parkin.</text>
+
+    <path d="M500 540 L500 573" fill="none" stroke="#527287" stroke-width="3" marker-end="url(#arrow)" />
+
+    <rect x="70" y="590" width="860" height="185" rx="18" fill="#ffffff" stroke="#cbd8e2" stroke-width="2" />
+    <circle cx="120" cy="636" r="24" fill="#0e766e" />
+    <text x="120" y="644" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700">3</text>
+    <text x="165" y="643" fill="#17364a" font-size="23" font-weight="700">Маркировка и распознавание</text>
+    <rect x="155" y="674" width="315" height="62" rx="31" fill="url(#mitoFill)" stroke="#287d74" stroke-width="4" />
+    <path d="M185 705 C215 678,245 733,275 702 S335 679,365 706 S425 730,450 699" fill="none" stroke="#368f84" stroke-width="4" />
+    <circle cx="210" cy="667" r="9" fill="#c47719" />
+    <circle cx="250" cy="664" r="9" fill="#c47719" />
+    <circle cx="290" cy="666" r="9" fill="#c47719" />
+    <text x="510" y="683" fill="#344b60" font-size="18">Parkin помогает помечать белки</text>
+    <text x="510" y="711" fill="#344b60" font-size="18">наружной мембраны убиквитином;</text>
+    <text x="510" y="739" fill="#344b60" font-size="18">рецепторы связывают метки с LC3.</text>
+
+    <path d="M500 780 L500 813" fill="none" stroke="#527287" stroke-width="3" marker-end="url(#arrow)" />
+
+    <rect x="70" y="830" width="860" height="180" rx="18" fill="#ffffff" stroke="#cbd8e2" stroke-width="2" />
+    <circle cx="120" cy="876" r="24" fill="#0e766e" />
+    <text x="120" y="884" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700">4</text>
+    <text x="165" y="883" fill="#17364a" font-size="23" font-weight="700">Захват и лизосомальная деградация</text>
+    <path d="M170 942 C170 899,240 899,240 942 C240 985,170 985,170 942 Z" fill="#d9e8f4" stroke="#1763a5" stroke-width="5" />
+    <path d="M193 942 C193 917,217 917,217 942 C217 966,193 966,193 942 Z" fill="url(#mitoFill)" stroke="#287d74" stroke-width="3" />
+    <circle cx="346" cy="943" r="42" fill="#dcefeb" stroke="#0e766e" stroke-width="4" />
+    <circle cx="334" cy="934" r="6" fill="#0e766e" />
+    <circle cx="359" cy="950" r="7" fill="#0e766e" />
+    <text x="440" y="933" fill="#344b60" font-size="18">Материал доставляется в кислый</text>
+    <text x="440" y="961" fill="#344b60" font-size="18">лизосомальный компартмент, где</text>
+    <text x="440" y="989" fill="#344b60" font-size="18">происходит расщепление.</text>
+
+    <rect x="70" y="1032" width="860" height="104" rx="14" fill="#fff5e8" stroke="#e7c89f" stroke-width="2" />
+    <text x="98" y="1070" fill="#684b2d" font-size="17" font-weight="700">Важно</text>
+    <text x="160" y="1070" fill="#684b2d" font-size="16">Схема упрощённая: PINK1/Parkin — один из путей митофагии.</text>
+    <text x="98" y="1104" fill="#684b2d" font-size="16">Изменение одного маркера или колокализация не доказывают завершённую деградацию.</text>
+  </g>
+</svg>
